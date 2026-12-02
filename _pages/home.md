@@ -316,35 +316,37 @@ My research examines how interaction changes intelligent behavior as AI systems 
   </tr>
 
 <!-- Publication 2026c -->
-  <tr style="border: none;">
-    <td style="vertical-align: top; width: 5%; padding-right: 10px; font-size: 14px; border: none;">[2026c]</td>
-    <td style="vertical-align: top; padding-left: 0; border: none;">
-      <div style="margin-bottom: 5px;">
-        <a href="https://doi.org/10.48550/arXiv.2601.12690">"Are We Writing an Advice Column for Spock Here?" Understanding Stereotypes in AI Advice for Autistic Users</a>
-      </div>
-      <div>
+<tr style="border: none;">
+  <td style="vertical-align: top; width: 5%; padding-right: 10px; font-size: 14px; border: none;">[2026c]</td>
+  <td style="vertical-align: top; padding-left: 0; border: none;">
+    <div style="margin-bottom: 5px;">
+      <a href="https://doi.org/10.48550/arXiv.2601.12690">"Are We Writing an Advice Column for Spock Here?" Understanding Stereotypes in AI Advice for Autistic Users</a>
+    </div>
+    <div>
       Caleb Wohn, Buse Carik, Xiaohan Ding, Sang Won Lee, Young-Ho Kim, and <strong>Eugenia H. Rho†</strong>.
-      </div>
-      <div style="margin-top: 5px; margin-bottom: 10px;">
-        <em>ACM Conference on Human Factors in Computing Systems (CHI)</em>, 2026 (Accepted).
-      </div>
-      <!-- Links: Slides + Video -->
-      <div style="margin-bottom: 10px; display: flex; gap: 16px;">
-        <!-- Slides Icon Link -->
-        <!--  <a href=""
-           target="_blank" rel="noopener" style="text-decoration: none; display: flex; align-items: center;">
-          <img src="{{ '/assets/icons/slides.svg' | relative_url }}" alt="Slides" style="width: 18px; height: 18px; margin-right: 6px;">
-          Slides
-        </a> -->
-        <!-- Video Icon Link -->
-        <!--<a href=""
-           target="_blank" rel="noopener" style="text-decoration: none; display: flex; align-items: center;">
-          <img src="{{ '/assets/icons/video.svg' | relative_url }}" alt="Video" style="width: 18px; height: 18px; margin-right: 6px;">
-          Video
-        </a> -->
-      </div>
-    </td>
-  </tr>
+    </div>
+    <div style="margin-top: 5px; margin-bottom: 10px;">
+      <em>ACM Conference on Human Factors in Computing Systems (CHI)</em>, 2026 (Accepted).
+    </div>
+    <!-- Links: Slides + Video -->
+    <div style="margin-bottom: 10px; display: flex; gap: 16px;">
+      <!-- Slides Icon Link -->
+      <!--
+      <a href=""
+         target="_blank" rel="noopener" style="text-decoration: none; display: flex; align-items: center;">
+        <img src="{{ '/assets/icons/slides.svg' | relative_url }}" alt="Slides" style="width: 18px; height: 18px; margin-right: 6px;">
+        Slides
+      </a>
+      -->
+      <!-- Video Icon Link -->
+      <a href="https://www.youtube.com/watch?v=GKwElBTsUYM"
+         target="_blank" rel="noopener" style="text-decoration: none; display: flex; align-items: center;">
+        <img src="{{ '/assets/icons/video.svg' | relative_url }}" alt="Video" style="width: 18px; height: 18px; margin-right: 6px;">
+        Video
+      </a>
+    </div>
+  </td>
+</tr>
 
 <!-- Publication 2026b -->
   <tr style="border: none;">
