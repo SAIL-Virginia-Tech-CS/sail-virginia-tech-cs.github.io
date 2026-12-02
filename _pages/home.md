@@ -331,13 +331,11 @@ My research examines how interaction changes intelligent behavior as AI systems 
     <!-- Links: Slides + Video -->
     <div style="margin-bottom: 10px; display: flex; gap: 16px;">
       <!-- Slides Icon Link -->
-      <!--
-      <a href=""
+      <a href="{{ '/assets/talk slides/cwohn_chci_at_bias_slides.pdf' | relative_url }}"
          target="_blank" rel="noopener" style="text-decoration: none; display: flex; align-items: center;">
         <img src="{{ '/assets/icons/slides.svg' | relative_url }}" alt="Slides" style="width: 18px; height: 18px; margin-right: 6px;">
         Slides
       </a>
-      -->
       <!-- Video Icon Link -->
       <a href="https://www.youtube.com/watch?v=GKwElBTsUYM"
          target="_blank" rel="noopener" style="text-decoration: none; display: flex; align-items: center;">
